@@ -1,4 +1,4 @@
-# Themes Creation
+# Create theme
 
 1) Go to your game folder and create the folder themes if not exists
 
@@ -60,9 +60,9 @@ An example of a theme.jmmt
 ```
 Note that all the colors are object with the r (red), g (green), b (blue) propeties, this numbers must be between 0 and 255 
 
-## Share you theme
+# Share you theme
 Once you are done you can zip your theme's folder and send it to other players so they can use it to
 
-## Add new Theme
+# Add new Theme
 on the configuration dialog on the bottom right of the themes list you  see a plus icon, click on it, select the zip file and pres open
 
