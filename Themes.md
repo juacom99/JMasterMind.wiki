@@ -56,7 +56,9 @@ An example of a theme.jmmt
     "g":51,
     "b":51
     }
-}'''
+}
+```
+Note that all the colors are object with the r (red), g (green), b (blue) propeties, this numbers must be between 0 and 255 
 
 ## Share you theme
 Once you are done you can zip your theme's folder and send it to other players so they can use it to
